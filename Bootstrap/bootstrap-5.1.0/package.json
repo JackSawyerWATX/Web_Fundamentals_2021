@@ -173,5 +173,10 @@
     "peerDependencies": {
       "@popperjs/core": "^2.9.3"
     }
+  },
+  "overrides": {
+    "browserstacktunnel-wrapper": {
+      "unzipper": "0.12.5"
+    }
   }
 }
